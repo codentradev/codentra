@@ -819,7 +819,7 @@
       },
       {
         "q": "Czy Mimi czyta moje wiadomości i e-maile?",
-        "a": "Nie. Mimi pomaga je napisać i wysłać, ale nie przegląda Twojej skrzynki ani historii rozmów. Wyjątkiem jest Telegram: jeśli wykupisz tę integrację i podłączysz własnego bota, Mimi na polecenie odczyta wiadomości wysłane do tego bota."
+        "a": "Sama z siebie nie — Mimi nie ma dostępu do Twojej skrzynki ani historii rozmów. Pomaga pisać i wysyłać wiadomości, a w samochodzie może czytać na głos SMS-y i iMessage, które przekaże jej ustawiona przez Ciebie automatyzacja w aplikacji Skróty; ich treść zostaje na telefonie i nie trafia do modelu językowego. Osobnym wyjątkiem jest Telegram: jeśli wykupisz tę integrację i podłączysz własnego bota, Mimi na polecenie odczyta wiadomości wysłane do tego bota."
       },
       {
         "q": "Czym jest integracja z Telegramem?",
