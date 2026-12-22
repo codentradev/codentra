@@ -819,7 +819,7 @@
       },
       {
         "q": "Does Mimi read my messages and emails?",
-        "a": "No. Mimi helps you write and send them, but it does not browse your inbox or your conversation history. Telegram is the exception: if you buy that integration and connect your own bot, Mimi will read out messages sent to that bot when you ask."
+        "a": "Not on its own — Mimi has no access to your inbox or your conversation history. It helps you write and send messages, and in the car it can read aloud the text messages and iMessages passed to it by an automation you set up in the Shortcuts app; their content stays on your phone and does not go to the language model. Telegram is a separate exception: if you buy that integration and connect your own bot, Mimi will read out messages sent to that bot when you ask."
       },
       {
         "q": "What is the Telegram integration?",
