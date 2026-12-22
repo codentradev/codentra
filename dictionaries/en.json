@@ -840,7 +840,7 @@
     "back": "Back to Mimi",
     "eyebrow": "Document",
     "title": "Privacy policy of the Mimi app",
-    "updated": "Last updated: 2 October 2026",
+    "updated": "Last updated: 22 December 2026",
     "lead": "Mimi has no user accounts, servers or database on Codentra's side. We do not collect, store or analyse your data. Everything Mimi knows is on your phone. The only data that leaves the device is the content of your command, sent to the language model provider — on your own API key and at your own expense.",
     "permissionsTitle": "System permissions",
     "permissionsIntro": "Mimi asks for a permission only when the first command requires it. You can refuse any of them — only that one group of commands will then stop working.",
@@ -881,7 +881,7 @@
       },
       {
         "name": "Notifications",
-        "use": "timers, alarms and reminders"
+        "use": "timers, alarms and reminders; a silent notification that starts your text-message shortcut"
       },
       {
         "name": "Media (Apple Music)",
@@ -902,6 +902,7 @@
         "body": [
           "In order to understand a command, Mimi sends to Anthropic's API (api.anthropic.com) the content of your command — typed or converted from speech to text — the context of the last few utterances in the conversation, and the current date and time, so that “tomorrow” or “in two hours” are understood correctly.",
           "If the command concerns a specific person or place, that context may include the data necessary to carry it out: the name and phone number of the contact found, the recipient's email address, the name of the destination or your approximate location. The scope is limited to what is needed to execute the command.",
+          "When Mimi reads a text message or iMessage aloud to you (section 4), only the sender's name or number is added to that context — so that a command such as “reply that…” reaches the right person. Mimi does not send the content of the messages you receive to Anthropic.",
           "Requests are sent on your own Anthropic API key, which you create and enter in the app yourself. You settle payments with Anthropic directly, and your data is subject to Anthropic's privacy policy and terms. Codentra has no access to the content of your requests or to your Anthropic account."
         ],
         "list": []
@@ -921,6 +922,7 @@
         ],
         "list": [
           "Health and activity data from the Health app (steps, heart rate, calories burned, workouts). Readings are shown and read out loud on the device only; they do not go to the language model or anywhere else.",
+          "Text messages and iMessages you receive — Mimi has no access to the Messages app. If you yourself set up, in the Shortcuts app, the automation or shortcut described in Mimi's Settings, Shortcuts passes Mimi the content of a message, its sender and the time it arrived, so that Mimi can read it aloud. Mimi stores them on the device only and uses them for at most 12 hours; older ones are removed at the latest when it stores the next message. The content of a message and the time it arrived do not go to the language model or anywhere else; the sender's name or number is covered in section 2.",
           "Notes saved in Mimi — stored in the app's local database.",
           "Photos — Mimi opens the camera or the system photo library; images are not transmitted to anyone.",
           "Files and PDF documents created by Mimi — they stay in the app's directory on the device.",
@@ -935,7 +937,7 @@
         "list": [
           "Telegram (a subscription feature) — the message content and the chat identifier go to the Telegram Bot API, on your own bot token.",
           "Calls and text messages through Twilio (an optional feature, for advanced users) — the destination number and the message content go to Twilio, on an account belonging to you. Codentra is not an intermediary in the call or in its billing.",
-          "Text messages, iMessages and emails sent without these features go through the standard iOS system sheets — Mimi only fills them in, and you confirm the sending."
+          "Text messages, iMessages and emails sent without these features go through the standard iOS system sheets — Mimi only fills them in, and you confirm the sending. In the car (CarPlay), a text message is sent by the “Mimi SMS” shortcut that you create in the Shortcuts app, after you confirm by voice or with a tap: Mimi hands that shortcut the number and the text of the message."
         ]
       },
       {
@@ -968,7 +970,7 @@
       {
         "h": "9. Retention period",
         "body": [
-          "Codentra does not store data, so it sets no retention period for it. Data on the device stays there until you delete it. The conversation history lives only until the app is closed, and you can clear it with the bin icon. Notes, settings and keys are erased by the “Delete all Mimi data” option in Settings. Retention periods on the side of Anthropic, Telegram and Twilio are set by their own policies."
+          "Codentra does not store data, so it sets no retention period for it. Data on the device stays there until you delete it. Messages are the exception: Mimi uses received messages passed to it by Shortcuts for at most 12 hours and removes them at the latest when it stores the next message; the number and text of a message handed over for sending in the car are removed once it has been sent — if it is not sent, they expire after 10 minutes and are removed at the latest the first time the app is launched after that. The conversation history lives only until the app is closed, and you can clear it with the bin icon. Notes, settings, keys and stored messages are erased by the “Delete all Mimi data” option in Settings. Retention periods on the side of Anthropic, Telegram and Twilio are set by their own policies."
         ],
         "list": []
       },

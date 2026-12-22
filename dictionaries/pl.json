@@ -840,7 +840,7 @@
     "back": "Wróć do Mimi",
     "eyebrow": "Dokument",
     "title": "Polityka prywatności aplikacji Mimi",
-    "updated": "Ostatnia aktualizacja: 2 października 2026",
+    "updated": "Ostatnia aktualizacja: 22 grudnia 2026",
     "lead": "Mimi nie ma kont użytkowników, serwerów ani bazy danych po stronie Codentra. Nie zbieramy, nie przechowujemy i nie analizujemy Twoich danych. Wszystko, co Mimi wie, znajduje się na Twoim telefonie. Jedyne dane, które opuszczają urządzenie, to treść polecenia wysyłana do dostawcy modelu językowego — na Twoim własnym kluczu API i na Twój rachunek.",
     "permissionsTitle": "Uprawnienia systemowe",
     "permissionsIntro": "Mimi prosi o uprawnienie dopiero wtedy, gdy pierwsze polecenie go wymaga. Każdego możesz odmówić — przestanie wtedy działać tylko ta jedna grupa poleceń.",
@@ -881,7 +881,7 @@
       },
       {
         "name": "Powiadomienia",
-        "use": "timery, budziki i przypomnienia"
+        "use": "timery, budziki i przypomnienia; ciche powiadomienie uruchamiające Twój skrót do SMS-ów"
       },
       {
         "name": "Multimedia (Apple Music)",
@@ -902,6 +902,7 @@
         "body": [
           "Aby zrozumieć polecenie, Mimi wysyła do interfejsu API firmy Anthropic (api.anthropic.com) treść Twojego polecenia — wpisanego lub zamienionego na tekst z mowy, kontekst kilku ostatnich wypowiedzi w rozmowie oraz bieżącą datę i godzinę, aby poprawnie rozumieć „jutro” czy „za dwie godziny”.",
           "Jeśli polecenie dotyczy konkretnej osoby lub miejsca, w tym kontekście mogą znaleźć się dane niezbędne do jego wykonania: imię i numer telefonu znalezionego kontaktu, adres e-mail odbiorcy, nazwa miejsca docelowego albo Twoje przybliżone położenie. Zakres jest ograniczony do tego, co potrzebne do realizacji polecenia.",
+          "Gdy Mimi przeczyta Ci na głos wiadomość SMS lub iMessage (punkt 4), do tego kontekstu trafia wyłącznie nazwa albo numer nadawcy — po to, żeby polecenie w rodzaju „odpisz, że…” dotarło do właściwej osoby. Treści odebranych wiadomości Mimi nie wysyła do Anthropic.",
           "Zapytania wysyłane są na Twoim własnym kluczu API Anthropic, który sam tworzysz i wprowadzasz w aplikacji. Z Anthropic rozliczasz się bezpośrednio, a Twoje dane podlegają polityce prywatności i warunkom Anthropic. Codentra nie ma dostępu do treści Twoich zapytań ani do Twojego konta Anthropic."
         ],
         "list": []
@@ -921,6 +922,7 @@
         ],
         "list": [
           "Dane zdrowotne i aktywności z aplikacji Zdrowie (kroki, puls, spalone kalorie, treningi). Odczyty są prezentowane i czytane na głos tylko na urządzeniu; nie trafiają do modelu językowego ani nigdzie indziej.",
+          "Odebrane wiadomości SMS i iMessage — Mimi nie ma dostępu do aplikacji Wiadomości. Jeśli sam ustawisz w aplikacji Skróty automatyzację albo skrót opisany w Ustawieniach Mimi, Skróty przekazują Mimi treść wiadomości, jej nadawcę i porę nadejścia, żeby mogła przeczytać je na głos. Mimi zapisuje je wyłącznie na urządzeniu i korzysta z nich najwyżej przez 12 godzin; starsze usuwa najpóźniej wtedy, gdy zapisuje kolejną wiadomość. Treść wiadomości i pora jej nadejścia nie trafiają do modelu językowego ani nigdzie indziej; o nazwie lub numerze nadawcy mówi punkt 2.",
           "Notatki zapisywane w Mimi — przechowywane w lokalnej bazie aplikacji.",
           "Zdjęcia — Mimi otwiera aparat lub galerię systemową; obrazy nie są nikomu przesyłane.",
           "Pliki i dokumenty PDF tworzone przez Mimi — pozostają w katalogu aplikacji na urządzeniu.",
@@ -935,7 +937,7 @@
         "list": [
           "Telegram (funkcja subskrypcyjna) — treść wiadomości i identyfikator czatu trafiają do interfejsu Telegram Bot API, na Twoim własnym tokenie bota.",
           "Połączenia i SMS-y przez Twilio (funkcja opcjonalna, dla zaawansowanych) — numer docelowy i treść wiadomości trafiają do Twilio, na konto należące do Ciebie. Codentra nie pośredniczy ani w połączeniu, ani w jego rozliczeniu.",
-          "Wiadomości SMS, iMessage i e-maile wysyłane bez tych funkcji przechodzą przez standardowe okna systemowe iOS — Mimi jedynie je wypełnia, a wysyłkę potwierdzasz Ty."
+          "Wiadomości SMS, iMessage i e-maile wysyłane bez tych funkcji przechodzą przez standardowe okna systemowe iOS — Mimi jedynie je wypełnia, a wysyłkę potwierdzasz Ty. W samochodzie (CarPlay) SMS-a wysyła utworzony przez Ciebie skrót „Mimi SMS” w aplikacji Skróty, po Twoim potwierdzeniu głosem albo stuknięciem: Mimi przekazuje temu skrótowi numer i treść wiadomości."
         ]
       },
       {
@@ -968,7 +970,7 @@
       {
         "h": "9. Okres przechowywania",
         "body": [
-          "Codentra nie przechowuje danych, więc nie określa dla nich okresu retencji. Dane na urządzeniu pozostają tam do momentu, w którym je usuniesz. Historia rozmowy żyje tylko do zamknięcia aplikacji i możesz ją wyczyścić ikoną kosza. Notatki, ustawienia i klucze kasuje opcja „Usuń wszystkie dane Mimi” w Ustawieniach. Okresy retencji po stronie Anthropic, Telegrama i Twilio określają ich własne polityki."
+          "Codentra nie przechowuje danych, więc nie określa dla nich okresu retencji. Dane na urządzeniu pozostają tam do momentu, w którym je usuniesz. Wyjątkiem są wiadomości: z odebranych, które przekazały Mimi Skróty, Mimi korzysta najwyżej przez 12 godzin i usuwa je najpóźniej przy zapisie kolejnej wiadomości, a numer i treść SMS-a przekazanego do wysyłki w samochodzie usuwa po jego wysłaniu; jeśli do wysyłki nie dojdzie, tracą ważność po 10 minutach i znikają najpóźniej przy pierwszym uruchomieniu aplikacji po tym czasie. Historia rozmowy żyje tylko do zamknięcia aplikacji i możesz ją wyczyścić ikoną kosza. Notatki, ustawienia, klucze i zapisane wiadomości kasuje opcja „Usuń wszystkie dane Mimi” w Ustawieniach. Okresy retencji po stronie Anthropic, Telegrama i Twilio określają ich własne polityki."
         ],
         "list": []
       },
