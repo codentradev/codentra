@@ -1,5 +1,6 @@
 import type { MetadataRoute } from 'next';
 import { i18n } from '@/lib/i18n-config';
+import { GUIDE_SLUGS } from '@/lib/mimi-guides/types';
 
 const BASE = 'https://codentra.pl';
 
@@ -12,6 +13,12 @@ const PATHS: Array<{ path: string; priority: number; changeFrequency: MetadataRo
   { path: '/contivo/ksiegowosc-ai', priority: 0.8, changeFrequency: 'monthly' },
   { path: '/contivo/alternatywa-dla-optima-enova-symfonia', priority: 0.8, changeFrequency: 'monthly' },
   { path: '/mimi', priority: 0.9, changeFrequency: 'weekly' },
+  { path: '/mimi/skroty', priority: 0.8, changeFrequency: 'monthly' },
+  ...GUIDE_SLUGS.map((slug) => ({
+    path: `/mimi/skroty/${slug}`,
+    priority: 0.7,
+    changeFrequency: 'monthly' as const,
+  })),
   { path: '/mimi/prywatnosc', priority: 0.4, changeFrequency: 'yearly' },
   { path: '/mimi/warunki', priority: 0.4, changeFrequency: 'yearly' },
   { path: '/mimi/pomoc', priority: 0.6, changeFrequency: 'monthly' },

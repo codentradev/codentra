@@ -267,7 +267,8 @@
       "contivoSite": "contivo.pl — program księgowy AI",
       "mimi": "Mimi — asystent głosowy",
       "mimiPrivacy": "Mimi — prywatność",
-      "mimiSupport": "Mimi — pomoc"
+      "mimiSupport": "Mimi — pomoc",
+      "mimiGuides": "Mimi — skróty krok po kroku"
     },
     "copyright": "Wszystkie prawa zastrzeżone.",
     "tagline": "Built with care in Świdnica",
@@ -749,6 +750,7 @@
     "carTitlePre": "CarPlay —",
     "carTitleGradient": "bez dotykania telefonu",
     "carBody": "Po podłączeniu samochodu Mimi sama zaczyna nasłuchiwać. Mówisz „hey Mimi”, wydajesz polecenie, a odpowiedź słyszysz przez głośniki auta. Na ekranie nie pojawia się tekst do czytania — tam ma być droga, nie zdania.",
+    "carGuides": "Jak ustawić skróty do SMS-ów i połączeń",
     "carPoints": [
       "Nasłuch hasła działa w całości na urządzeniu, bez wysyłania dźwięku",
       "Odpowiedzi są czytane na głos, a nie wyświetlane",
@@ -788,6 +790,8 @@
     "docsEyebrow": "Dokumenty",
     "docsTitle": "Dokumenty i pomoc",
     "docsIntro": "Pełne wersje dokumentów dotyczących aplikacji Mimi.",
+    "docGuides": "Skróty krok po kroku",
+    "docGuidesDesc": "SMS-y i połączenia: instrukcje ze zrzutem każdego ekranu.",
     "docPrivacy": "Polityka prywatności",
     "docPrivacyDesc": "Co trafia poza urządzenie, co zostaje, jak usunąć swoje dane.",
     "docTerms": "Warunki korzystania",
@@ -1064,6 +1068,9 @@
     "eyebrow": "Wsparcie",
     "title": "Pomoc i kontakt",
     "lead": "Najpierw sprawdź rozwiązania poniżej — pokrywają większość zgłoszeń. Jeśli nie pomogą, napisz na hello@codentra.pl. Odpowiadamy w ciągu jednego dnia roboczego.",
+    "guidesTitle": "Ustawiasz skrót do SMS-ów albo połączeń?",
+    "guidesBody": "Mamy instrukcje krok po kroku, ze zrzutem każdego ekranu.",
+    "guidesButton": "Otwórz instrukcje",
     "contactTitle": "Napisz do nas",
     "contactBody": "Opisz, co się dzieje, i podaj model telefonu oraz wersję iOS. Jeśli pojawił się komunikat błędu, przepisz go w całości — to zwykle wystarcza, żeby od razu wskazać przyczynę.",
     "contactEmail": "hello@codentra.pl",

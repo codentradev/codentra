@@ -1,7 +1,7 @@
 import type { Metadata } from 'next';
 import Image from 'next/image';
 import Link from 'next/link';
-import { ArrowLeft, Mail, Sparkles } from 'lucide-react';
+import { ArrowLeft, ListChecks, Mail, Sparkles } from 'lucide-react';
 import { OG_IMAGE } from '@/lib/seo';
 import { Navigation } from '@/components/Navigation';
 import { Footer } from '@/components/Footer';
@@ -123,7 +123,23 @@ export default async function MimiSupportPage({
               {p.topicsTitle}
             </h2>
 
-            <div className="mt-6 grid gap-3">
+            <Link
+              href={`/${lang}/mimi/skroty`}
+              className="mt-6 flex flex-col gap-4 rounded-2xl border border-brand-teal/25 bg-brand-teal/[0.06] p-5 transition-colors hover:border-brand-teal/50 sm:flex-row sm:items-center sm:justify-between md:p-6"
+            >
+              <span>
+                <span className="font-display text-base font-semibold text-fg">{p.guidesTitle}</span>
+                <span className="mt-1 block text-pretty leading-relaxed text-fg-muted">
+                  {p.guidesBody}
+                </span>
+              </span>
+              <span className="inline-flex shrink-0 items-center gap-2 font-medium text-brand-teal">
+                <ListChecks size={18} aria-hidden />
+                {p.guidesButton}
+              </span>
+            </Link>
+
+            <div className="mt-3 grid gap-3">
               {p.topics.map((t) => (
                 <details
                   key={t.q}
