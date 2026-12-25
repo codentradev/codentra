@@ -88,7 +88,7 @@ export default async function MimiGuidesPage({ params }: Props) {
                         alt=""
                         width={804}
                         height={1748}
-                        sizes="190px"
+                        unoptimized
                         className="absolute right-[-14px] top-8 h-auto w-full rounded-[22px] ring-1 ring-white/10 transition-transform duration-300 group-hover:-translate-y-1"
                       />
                       <span aria-hidden className="block h-56" />

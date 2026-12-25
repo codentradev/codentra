@@ -30,7 +30,9 @@ export function GuideShot({ shot, lang, zoom }: { shot: Shot; lang: Locale; zoom
           alt={shot.alt}
           width={FILE.width}
           height={FILE.height}
-          sizes="218px"
+          // Pliki mają już docelowy rozmiar i format. Przeliczanie ich na serwerze przy
+          // pierwszym wejściu trwało na produkcji 7–9 s na stronę.
+          unoptimized
           className="block h-auto w-full"
         />
         {/* Wyspa: na części zrzutów symulator jej nie rysuje. */}
