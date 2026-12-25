@@ -33,13 +33,13 @@ import { getDictionary } from '@/lib/get-dictionary';
 import type { Locale } from '@/lib/i18n-config';
 
 /**
- * Adres aplikacji w App Store.
- *
- * `null`, dopóki Apple jej nie opublikuje — wtedy przycisk jest nieaktywny
- * i opatrzony informacją „wkrótce". Po publikacji wystarczy wkleić tu adres
- * (https://apps.apple.com/pl/app/...), a przycisk sam stanie się odnośnikiem.
+ * Mimi w App Store. Polska strona prowadzi do polskiego sklepu, angielska — bez kraju
+ * w adresie, bo czytają ją ludzie z różnych krajów i iPhone sam otwiera ich sklep.
  */
-const APP_STORE_URL: string | null = null;
+const APP_STORE_URL: Record<Locale, string> = {
+  pl: 'https://apps.apple.com/pl/app/id6818620560',
+  en: 'https://apps.apple.com/app/id6818620560',
+};
 
 const FEATURE_ICONS = [
   CalendarDays,
@@ -246,37 +246,19 @@ export default async function MimiPage({
                   {p.lead}
                 </p>
 
-                {/* Przycisk App Store — aktywny dopiero po publikacji aplikacji. */}
-                <div className="flex flex-col gap-3">
-                  <div className="flex flex-wrap items-center gap-3">
-                    {APP_STORE_URL ? (
-                      <a
-                        href={APP_STORE_URL}
-                        target="_blank"
-                        rel="noopener noreferrer"
-                        className="btn-primary"
-                      >
-                        <Smartphone size={16} />
-                        {p.appStoreButton}
-                      </a>
-                    ) : (
-                      <span
-                        aria-disabled="true"
-                        className="inline-flex cursor-not-allowed items-center justify-center gap-2 rounded-full border border-dashed border-white/15 bg-white/[0.03] px-6 py-3 font-medium text-fg-muted"
-                      >
-                        <Smartphone size={16} />
-                        {p.appStoreTitle}
-                      </span>
-                    )}
-                    <a href={`#dokumenty`} className="btn-ghost">
-                      {p.ctaDocs}
-                    </a>
-                  </div>
-                  {APP_STORE_URL ? null : (
-                    <p className="max-w-md text-xs text-fg-subtle">
-                      {p.appStoreNote}
-                    </p>
-                  )}
+                <div className="flex flex-wrap items-center gap-3">
+                  <a
+                    href={APP_STORE_URL[lang]}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="btn-primary"
+                  >
+                    <Smartphone size={16} aria-hidden />
+                    {p.appStoreButton}
+                  </a>
+                  <a href={`#dokumenty`} className="btn-ghost">
+                    {p.ctaDocs}
+                  </a>
                 </div>
               </div>
 
