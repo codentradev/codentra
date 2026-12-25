@@ -35,7 +35,7 @@ export function GuideSteps({
           <li
             key={step.title}
             id={`krok-${start + i}`}
-            className="grid scroll-mt-28 gap-x-12 gap-y-6 border-t border-white/[0.06] py-8 md:py-10 lg:grid-cols-[minmax(0,1fr)_auto]"
+            className="grid scroll-mt-28 gap-x-12 gap-y-6 border-t border-white/[0.06] py-8 md:py-10 xl:grid-cols-[minmax(0,1fr)_auto]"
           >
             <div className="flex max-w-xl gap-4">
               <span
@@ -65,7 +65,7 @@ export function GuideSteps({
             </div>
 
             {step.shots && (
-              <div className="-mx-6 flex snap-x scroll-px-6 gap-4 overflow-x-auto px-6 pb-4 lg:mx-0 lg:overflow-visible lg:px-0 lg:pb-0">
+              <div className="-mx-6 flex snap-x scroll-px-6 gap-4 overflow-x-auto px-6 pb-4 xl:mx-0 xl:overflow-visible xl:px-0 xl:pb-0">
                 {step.shots.map((shot) => (
                   <GuideShot key={shot.src} shot={shot} lang={lang} zoom={ui.zoom} />
                 ))}
