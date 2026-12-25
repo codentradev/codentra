@@ -267,7 +267,8 @@
       "contivoSite": "contivo.pl — AI accounting software",
       "mimi": "Mimi — voice assistant",
       "mimiPrivacy": "Mimi — privacy",
-      "mimiSupport": "Mimi — support"
+      "mimiSupport": "Mimi — support",
+      "mimiGuides": "Mimi — shortcuts step by step"
     },
     "copyright": "All rights reserved.",
     "tagline": "Built with care in Świdnica",
@@ -749,6 +750,7 @@
     "carTitlePre": "CarPlay —",
     "carTitleGradient": "without touching the phone",
     "carBody": "Once the car is connected, Mimi starts listening on its own. You say “hey Mimi”, give the command, and hear the answer through the car speakers. No text appears on the screen to read — the screen is for the road, not for sentences.",
+    "carGuides": "How to set up shortcuts for texts and calls",
     "carPoints": [
       "Wake-word listening runs entirely on the device, with no audio sent anywhere",
       "Answers are read out loud, not displayed",
@@ -788,6 +790,8 @@
     "docsEyebrow": "Documents",
     "docsTitle": "Documents and support",
     "docsIntro": "The full versions of the documents covering the Mimi app.",
+    "docGuides": "Shortcuts, step by step",
+    "docGuidesDesc": "Texts and calls: guides with a screenshot of every screen.",
     "docPrivacy": "Privacy policy",
     "docPrivacyDesc": "What leaves the device, what stays, how to delete your data.",
     "docTerms": "Terms of use",
@@ -1064,6 +1068,9 @@
     "eyebrow": "Support",
     "title": "Support and contact",
     "lead": "Check the fixes below first — they cover most of the reports we get. If they do not help, write to hello@codentra.pl. We get back to you within one business day.",
+    "guidesTitle": "Setting up a shortcut for texts or calls?",
+    "guidesBody": "We have step-by-step guides with a screenshot of every screen.",
+    "guidesButton": "Open the guides",
     "contactTitle": "Get in touch",
     "contactBody": "Describe what is happening and give your phone model and iOS version. If an error message appeared, copy it out in full — that is usually enough to point to the cause right away.",
     "contactEmail": "hello@codentra.pl",

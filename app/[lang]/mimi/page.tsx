@@ -22,6 +22,7 @@ import {
   FileText,
   Scale,
   LifeBuoy,
+  ListChecks,
 } from 'lucide-react';
 import { OG_IMAGE } from '@/lib/seo';
 import { Navigation } from '@/components/Navigation';
@@ -124,6 +125,12 @@ export default async function MimiPage({
   const p = dict.mimiPage;
 
   const docs = [
+    {
+      href: `/${lang}/mimi/skroty`,
+      Icon: ListChecks,
+      label: p.docGuides,
+      desc: p.docGuidesDesc,
+    },
     {
       href: `/${lang}/mimi/prywatnosc`,
       Icon: FileText,
@@ -407,6 +414,10 @@ export default async function MimiPage({
                   <p className="text-pretty leading-relaxed text-fg-muted">
                     {p.carBody}
                   </p>
+                  <Link href={`/${lang}/mimi/skroty`} className="btn-ghost mt-2">
+                    <ListChecks size={16} aria-hidden />
+                    {p.carGuides}
+                  </Link>
                 </div>
                 <ul className="flex flex-col gap-3 self-center">
                   {p.carPoints.map((c) => (
@@ -514,7 +525,7 @@ export default async function MimiPage({
               <p className="text-pretty text-fg-muted">{p.docsIntro}</p>
             </div>
 
-            <div className="mt-10 grid gap-5 md:grid-cols-3">
+            <div className="mt-10 grid gap-5 md:grid-cols-2 lg:grid-cols-4">
               {docs.map(({ href, Icon, label, desc }) => (
                 <Link
                   key={href}
