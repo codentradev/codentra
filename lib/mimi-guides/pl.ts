@@ -896,7 +896,7 @@ const content: GuideContent = {
               title: 'Włącz przełącznik w Mimi',
               body: [
                 LEAVE,
-                'W Mimi stuknij koło zębate, znajdź część o połączeniach i włącz przełącznik skrótu „Mimi połączenie”.',
+                'W Mimi stuknij koło zębate i wejdź w Ustawienia → „Dzwonienie bez potwierdzania” → Skrót „Mimi połączenie”. Pod listą kroków włącz „Skrót „Mimi połączenie” jest gotowy”.',
               ],
             },
             {

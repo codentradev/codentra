@@ -873,7 +873,7 @@ const content: GuideContent = {
               title: 'Turn on the switch in Mimi',
               body: [
                 LEAVE,
-                'In Mimi tap the gear icon, find the part about calls and turn on the switch for the “Mimi Call” shortcut.',
+                'In Mimi tap the gear icon and go to Settings → “Calling without Confirming” → “Mimi Call” Shortcut. Below the steps turn on “The “Mimi Call” shortcut is ready”.',
               ],
             },
             {
