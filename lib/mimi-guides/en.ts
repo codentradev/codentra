@@ -155,13 +155,13 @@ const content: GuideContent = {
   },
   guides: {
     'wysylanie-sms': {
-      metaTitle: 'Send texts with Mimi in the car — the “Mimi SMS” shortcut',
+      metaTitle: 'Send texts with Mimi without tapping — the “Mimi SMS” shortcut',
       metaDescription:
         'The “Mimi SMS” shortcut step by step, with screenshots: actions, the “Notification” trigger, the filter and Mimi’s settings.',
-      cardTitle: 'Sending texts in the car',
+      cardTitle: 'Sending texts without tapping',
       cardDescription: 'Say who to text and what to write, answer “yes”, and the text goes out by itself. The “Mimi SMS” shortcut.',
-      title: 'Sending texts in the car',
-      lead: 'In CarPlay, iOS doesn’t let other apps send texts, so Mimi does it with the “Mimi SMS” shortcut. You create it once. Then you say what to write and to whom, and after your “yes” the message goes out, with a locked iPhone too.',
+      title: 'Sending texts without tapping',
+      lead: 'iOS doesn’t let apps send texts on their own, so Mimi does it with the “Mimi SMS” shortcut. You create it once. Then you say what to write and to whom, and after your “yes” the message goes out by itself: in the car with a locked iPhone too, and since version 1.6 also from the iPhone, without the message form.',
       requirements: ['iPhone with iOS 27', 'Mimi 1.4 or later', 'Notifications allowed for Mimi'],
       copy: [
         { label: 'Shortcut name', value: 'Mimi SMS' },
@@ -275,22 +275,22 @@ const content: GuideContent = {
             {
               title: 'Turn on the switch in Mimi',
               body: [
-                'In Mimi tap the gear icon and, under “Texts in the Car”, open the “Mimi SMS” row. At the bottom turn on “The “Mimi SMS” shortcut is ready”.',
+                'In Mimi tap the gear icon and, under “Texting without Tapping”, open the “Mimi SMS” row. Before Mimi 1.6 this part is called “Texts in the Car”. At the bottom turn on “The “Mimi SMS” shortcut is ready”.',
                 'If you see “Allow Mimi to Send Notifications” there, tap it and allow. Without it the trigger gets no signal.',
               ],
               shots: [
-                { src: 'set-sms', alt: 'Mimi’s settings, “Texts in the Car”', rings: [[14, 229, 374, 56]] },
+                { src: 'set-sms', alt: 'Mimi’s settings, “Texting without Tapping”', rings: [[14, 473, 374, 56]] },
                 {
                   src: 'mimi-wysylka-2',
-                  alt: 'The “Texts in the Car” screen with the “The “Mimi SMS” shortcut is ready” switch turned on',
-                  rings: [[14, 676, 374, 56]],
+                  alt: 'The “Texting without Tapping” screen with the “The “Mimi SMS” shortcut is ready” switch turned on',
+                  rings: [[14, 519, 374, 56]],
                 },
               ],
             },
             {
               title: 'Send the first text while parked',
               body: [
-                'Connect the iPhone to the car and say, for example, “text Anna that I’m on my way”. Mimi reads the message back and asks “Send it?”. Say “yes” or tap “Send” on the car screen.',
+                'Say, for example, “text Anna that I’m on my way”. Mimi reads the message back and asks “Should I send this?”. Say “yes” or tap “Send” on the iPhone or car screen. Before Mimi 1.6 this works only when the iPhone is connected to the car.',
                 ALLOW,
               ],
             },
@@ -300,12 +300,12 @@ const content: GuideContent = {
       older: {
         title: 'On iOS 26 or earlier?',
         intro:
-          'Follow steps 1–6 and then turn on the switch in Mimi right away. These versions have no “Notification” trigger, so the shortcut only runs when the iPhone is unlocked. The switch from step 6 may be called “Show When Run”.',
+          'Follow steps 1–6 and then turn on the switch in Mimi right away. These versions have no “Notification” trigger, so the shortcut only runs in the car, with the iPhone unlocked, and its part in Mimi’s Settings is called “Texts in the Car”. The switch from step 6 may be called “Show When Run”.',
       },
       problems: [
         {
           q: 'Mimi says the text wasn’t sent',
-          a: 'Check in turn: the filter is “SMS Send” with no space at the end, the shortcut is called “Mimi SMS”, notifications are allowed for Mimi, and you chose “Always Allow” on the first run. The “Texts in the Car” screen shows when the trigger last worked.',
+          a: 'Check in turn: the filter is “SMS Send” with no space at the end, the shortcut is called “Mimi SMS”, notifications are allowed for Mimi, and you chose “Always Allow” on the first run. The “Texting without Tapping” screen shows when the trigger last worked.',
         },
         {
           q: 'The iPhone shows a message window instead of sending',
@@ -313,11 +313,11 @@ const content: GuideContent = {
         },
         {
           q: 'The shortcut stopped working after I changed Mimi’s language',
-          a: 'The shortcut name and the filter text depend on the language. You’ll find the current ones in Mimi on the “Texts in the Car” screen. Correct them in the shortcut.',
+          a: 'The shortcut name and the filter text depend on the language. You’ll find the current ones in Mimi on the “Texting without Tapping” screen. Correct them in the shortcut.',
         },
         {
           q: 'Do I need the shortcut outside the car?',
-          a: 'No. On the iPhone Mimi opens a ready text that you confirm with one tap.',
+          a: 'You don’t have to have it. Without the shortcut, Mimi opens a ready text on the iPhone that you confirm with one tap. With it, since version 1.6, the text goes out after your “yes”. Prefer the form? Turn off “From the iPhone too, without the form”. A text to several people at once always uses the form.',
         },
       ],
     },
@@ -472,7 +472,7 @@ const content: GuideContent = {
                 'Turn on “Also outside the car” if you want to test the automation without a car. Mimi then reads the message through the iPhone speaker or headphones.',
               ],
               shots: [
-                { src: 'set-sms', alt: 'Mimi’s settings, “Reading Messages”', rings: [[14, 400, 374, 53]] },
+                { src: 'set-sms', alt: 'Mimi’s settings, “Reading Messages”', rings: [[14, 660, 374, 53]] },
                 {
                   src: 'mimi-nowe-2',
                   alt: 'The switches “Read new messages aloud” and “Also outside the car”',
@@ -744,7 +744,7 @@ const content: GuideContent = {
                 'In Mimi tap the gear icon and, under “Reading Messages”, open “Unread from Before the Drive”. Turn on “The “Mimi SMS Inbox” shortcut is ready”.',
               ],
               shots: [
-                { src: 'set-sms', alt: 'Mimi’s settings, “Reading Messages”', rings: [[14, 453, 374, 53]] },
+                { src: 'set-sms', alt: 'Mimi’s settings, “Reading Messages”', rings: [[14, 712, 374, 53]] },
                 {
                   src: 'mimi-odczyt-2',
                   alt: 'The “Unread from Before the Drive” screen with the switch turned on',

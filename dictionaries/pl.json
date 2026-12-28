@@ -851,7 +851,7 @@
     "permissions": [
       {
         "name": "Mikrofon",
-        "use": "nagranie polecenia głosowego"
+        "use": "nagranie polecenia głosowego i odpowiedzi na pytanie Mimi; także mikrofonem połączonych słuchawek Bluetooth"
       },
       {
         "name": "Rozpoznawanie mowy",
@@ -913,6 +913,7 @@
         "h": "3. Rozpoznawanie mowy",
         "body": [
           "Zamianę mowy na tekst wykonuje mechanizm rozpoznawania mowy wbudowany w system iOS. Zależnie od ustawień i możliwości urządzenia odbywa się ona na urządzeniu albo na serwerach Apple. Mimi nie przechowuje nagrań dźwiękowych.",
+          "Mikrofon działa, gdy go uruchomisz, gdy włączysz w Ustawieniach jego start po otwarciu aplikacji oraz podczas nasłuchu hasła. Jeśli polecenie wydasz głosem, a Mimi o coś zapyta, mikrofon włącza się też na chwilę sam, żeby usłyszeć odpowiedź; ekran pokazuje wtedy, że Mimi słucha. Odpowiedź jest traktowana jak każde polecenie głosowe. Gdy masz połączone słuchawki Bluetooth, Mimi używa ich mikrofonu — możesz to wyłączyć w Ustawieniach Mimi.",
           "W Ustawieniach Mimi możesz włączyć opcję „Rozpoznawanie mowy tylko na urządzeniu” — wtedy nagranie nie opuszcza telefonu. Nasłuch hasła aktywującego („Mimi”, „hey Mimi”) działa wyłącznie na urządzeniu, zawsze."
         ],
         "list": []
@@ -939,7 +940,7 @@
         "list": [
           "Telegram (funkcja subskrypcyjna) — treść wiadomości i identyfikator czatu trafiają do interfejsu Telegram Bot API, na Twoim własnym tokenie bota.",
           "Połączenia i SMS-y przez Twilio (funkcja opcjonalna, dla zaawansowanych) — numer docelowy i treść wiadomości trafiają do Twilio, na konto należące do Ciebie. Codentra nie pośredniczy ani w połączeniu, ani w jego rozliczeniu.",
-          "Wiadomości SMS, iMessage i e-maile wysyłane bez tych funkcji przechodzą przez standardowe okna systemowe iOS — Mimi jedynie je wypełnia, a wysyłkę potwierdzasz Ty. W samochodzie (CarPlay) SMS-a wysyła utworzony przez Ciebie skrót „Mimi SMS” w aplikacji Skróty, po Twoim potwierdzeniu głosem albo stuknięciem: Mimi przekazuje temu skrótowi numer i treść wiadomości.",
+          "Wiadomości SMS, iMessage i e-maile wysyłane bez tych funkcji przechodzą przez standardowe okna systemowe iOS — Mimi jedynie je wypełnia, a wysyłkę potwierdzasz Ty. Jeśli utworzysz w aplikacji Skróty skrót „Mimi SMS”, SMS-a — w samochodzie (CarPlay) i na telefonie — wysyła ten skrót, po Twoim potwierdzeniu głosem albo stuknięciem: Mimi przekazuje temu skrótowi numer i treść wiadomości.",
           "Połączenia telefoniczne wykonuje system iOS na Twoim telefonie. Jeśli utworzysz w aplikacji Skróty skrót „Mimi połączenie”, Mimi przekazuje mu numer telefonu osoby, do której każesz zadzwonić."
         ]
       },
@@ -973,7 +974,7 @@
       {
         "h": "9. Okres przechowywania",
         "body": [
-          "Codentra nie przechowuje danych, więc nie określa dla nich okresu retencji. Dane na urządzeniu pozostają tam do momentu, w którym je usuniesz. Wyjątkiem są wiadomości: odebrane, które przekazały Mimi Skróty, Mimi usuwa po 12 godzinach (punkt 4), a numer i treść SMS-a przekazanego do wysyłki w samochodzie usuwa po jego wysłaniu; jeśli do wysyłki nie dojdzie, tracą ważność po 10 minutach i znikają najpóźniej przy pierwszym uruchomieniu aplikacji po tym czasie. Historia rozmowy żyje tylko do zamknięcia aplikacji i możesz ją wyczyścić ikoną kosza. Notatki, ustawienia, klucze i zapisane wiadomości kasuje opcja „Usuń wszystkie dane Mimi” w Ustawieniach. Okresy retencji po stronie Anthropic, Telegrama i Twilio określają ich własne polityki."
+          "Codentra nie przechowuje danych, więc nie określa dla nich okresu retencji. Dane na urządzeniu pozostają tam do momentu, w którym je usuniesz. Wyjątkiem są wiadomości: odebrane, które przekazały Mimi Skróty, Mimi usuwa po 12 godzinach (punkt 4), a numer i treść SMS-a przekazanego skrótowi do wysyłki usuwa po jego wysłaniu; jeśli do wysyłki nie dojdzie, tracą ważność po 10 minutach i znikają najpóźniej przy pierwszym uruchomieniu aplikacji po tym czasie. Historia rozmowy żyje tylko do zamknięcia aplikacji i możesz ją wyczyścić ikoną kosza. Notatki, ustawienia, klucze i zapisane wiadomości kasuje opcja „Usuń wszystkie dane Mimi” w Ustawieniach. Okresy retencji po stronie Anthropic, Telegrama i Twilio określają ich własne polityki."
         ],
         "list": []
       },
