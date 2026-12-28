@@ -171,7 +171,7 @@ const content: GuideContent = {
                 'Stuknij „Szukaj” i wpisz „Mimi”. Z listy wybierz „Odbiorca SMS-a z Mimi”.',
                 'Wyszukaj „Mimi” jeszcze raz i wybierz „Treść SMS-a z Mimi”.',
               ],
-              tip: 'Nie ma czynności Mimi na liście? Zaktualizuj Mimi, otwórz ją raz i wróć do Skrótów. „Numer z Mimi” ze zrzutu nie jest tu potrzebny, ma go dopiero Mimi nowsza niż 1.4.',
+              tip: 'Nie ma czynności Mimi na liście? Zaktualizuj Mimi, otwórz ją raz i wróć do Skrótów. „Numer z Mimi” ze zrzutu nie jest tu potrzebny, ma go Mimi od wersji 1.5.',
               shots: [
                 {
                   src: 'sms-lista',
@@ -389,7 +389,7 @@ const content: GuideContent = {
             {
               title: 'Dodaj „Przeczytaj wiadomość przez Mimi”',
               body: ['Stuknij „Szukaj”, wpisz „Mimi” i wybierz „Przeczytaj wiadomość przez Mimi”.'],
-              tip: 'Nie ma czynności Mimi na liście? Zaktualizuj Mimi, otwórz ją raz i wróć do Skrótów. „Numer z Mimi” ze zrzutu ma dopiero Mimi nowsza niż 1.4.',
+              tip: 'Nie ma czynności Mimi na liście? Zaktualizuj Mimi, otwórz ją raz i wróć do Skrótów. „Numer z Mimi” ze zrzutu ma Mimi od wersji 1.5.',
               shots: [
                 {
                   src: 'new-lista',
@@ -814,14 +814,14 @@ const content: GuideContent = {
         'Skrót „Mimi połączenie” krok po kroku, ze zrzutami ekranu. Mówisz „zadzwoń do…”, a iPhone łączy bez dodatkowego pytania.',
       cardTitle: 'Dzwonienie bez potwierdzania',
       cardDescription: 'Mówisz „zadzwoń do Ani”, a iPhone łączy bez dodatkowego pytania. Skrót „Mimi połączenie”.',
-      badge: 'Mimi nowsza niż 1.4',
+      badge: 'Mimi 1.5 lub nowsza',
       title: 'Dzwonienie bez potwierdzania',
       lead: 'Gdy aplikacja chce zadzwonić, iOS pokazuje okno z pytaniem i czeka na stuknięcie. Skrót „Mimi połączenie” je omija: mówisz „zadzwoń do Ani”, Mimi zapowiada, do kogo dzwoni, i łączy. Tworzysz go raz.',
       notice:
-        'Ten skrót wymaga Mimi nowszej niż 1.4. Jeśli w kroku 3 nie ma na liście czynności „Numer z Mimi”, Twoja Mimi jest starsza. Zaktualizuj ją w App Store, a gdy aktualizacji jeszcze nie ma — wróć tu po kolejnym wydaniu.',
+        'Ten skrót wymaga Mimi 1.5 lub nowszej. Jeśli w kroku 3 nie ma na liście czynności „Numer z Mimi”, zaktualizuj Mimi w App Store, otwórz ją raz i wróć do Skrótów.',
       requirements: [
         'iPhone z iOS 27',
-        'Mimi nowsza niż 1.4',
+        'Mimi 1.5 lub nowsza',
         'Zgoda na powiadomienia Mimi',
       ],
       copy: [{ label: 'Nazwa skrótu i filtr powiadomienia', value: 'Mimi połączenie' }],
