@@ -851,7 +851,7 @@
     "permissions": [
       {
         "name": "Microphone",
-        "use": "recording a voice command"
+        "use": "recording a voice command and your answer to a question from Mimi; also with the microphone of connected Bluetooth headphones"
       },
       {
         "name": "Speech recognition",
@@ -913,6 +913,7 @@
         "h": "3. Speech recognition",
         "body": [
           "Speech-to-text conversion is performed by the speech recognition built into iOS. Depending on your settings and the capabilities of the device, it happens on the device or on Apple's servers. Mimi does not store audio recordings.",
+          "The microphone is on when you start it, when you have set it in Settings to start with the app, and while Mimi listens for the wake word. If you give a command by voice and Mimi asks you something, the microphone also turns on briefly by itself to hear your answer; the screen then shows that Mimi is listening. The answer is treated like any other voice command. When Bluetooth headphones are connected, Mimi uses their microphone — you can turn this off in Mimi's Settings.",
           "In Mimi's Settings you can turn on the “On-device speech recognition only” option — the recording then does not leave the phone. Listening for the wake word (“Mimi”, “hey Mimi”) always runs on the device only."
         ],
         "list": []
@@ -939,7 +940,7 @@
         "list": [
           "Telegram (a subscription feature) — the message content and the chat identifier go to the Telegram Bot API, on your own bot token.",
           "Calls and text messages through Twilio (an optional feature, for advanced users) — the destination number and the message content go to Twilio, on an account belonging to you. Codentra is not an intermediary in the call or in its billing.",
-          "Text messages, iMessages and emails sent without these features go through the standard iOS system sheets — Mimi only fills them in, and you confirm the sending. In the car (CarPlay), a text message is sent by the “Mimi SMS” shortcut that you create in the Shortcuts app, after you confirm by voice or with a tap: Mimi hands that shortcut the number and the text of the message.",
+          "Text messages, iMessages and emails sent without these features go through the standard iOS system sheets — Mimi only fills them in, and you confirm the sending. If you create the “Mimi SMS” shortcut in the Shortcuts app, that shortcut sends the text message — in the car (CarPlay) and on the phone — after you confirm by voice or with a tap: Mimi hands that shortcut the number and the text of the message.",
           "Phone calls are placed by iOS on your phone. If you create the “Mimi Call” shortcut in the Shortcuts app, Mimi hands it the phone number of the person you want to call."
         ]
       },
@@ -973,7 +974,7 @@
       {
         "h": "9. Retention period",
         "body": [
-          "Codentra does not store data, so it sets no retention period for it. Data on the device stays there until you delete it. Messages are the exception: Mimi removes received messages passed to it by Shortcuts after 12 hours (section 4); the number and text of a message handed over for sending in the car are removed once it has been sent — if it is not sent, they expire after 10 minutes and are removed at the latest the first time the app is launched after that. The conversation history lives only until the app is closed, and you can clear it with the bin icon. Notes, settings, keys and stored messages are erased by the “Delete all Mimi data” option in Settings. Retention periods on the side of Anthropic, Telegram and Twilio are set by their own policies."
+          "Codentra does not store data, so it sets no retention period for it. Data on the device stays there until you delete it. Messages are the exception: Mimi removes received messages passed to it by Shortcuts after 12 hours (section 4); the number and text of a message handed to the shortcut for sending are removed once it has been sent — if it is not sent, they expire after 10 minutes and are removed at the latest the first time the app is launched after that. The conversation history lives only until the app is closed, and you can clear it with the bin icon. Notes, settings, keys and stored messages are erased by the “Delete all Mimi data” option in Settings. Retention periods on the side of Anthropic, Telegram and Twilio are set by their own policies."
         ],
         "list": []
       },

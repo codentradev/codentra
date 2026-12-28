@@ -132,13 +132,13 @@ const content: GuideContent = {
   },
   guides: {
     'wysylanie-sms': {
-      metaTitle: 'Wysyłanie SMS-ów z Mimi w samochodzie — skrót „Mimi SMS”',
+      metaTitle: 'Wysyłanie SMS-ów z Mimi bez stukania — skrót „Mimi SMS”',
       metaDescription:
         'Skrót „Mimi SMS” krok po kroku, ze zrzutami ekranu: czynności, wyzwalacz „Powiadomienie”, filtr i ustawienia w Mimi.',
-      cardTitle: 'Wysyłanie SMS-ów w aucie',
+      cardTitle: 'Wysyłanie SMS-ów bez stukania',
       cardDescription: 'Mówisz, do kogo i co napisać, potwierdzasz „tak”, a SMS wychodzi sam. Skrót „Mimi SMS”.',
-      title: 'Wysyłanie SMS-ów w samochodzie',
-      lead: 'W CarPlay iOS nie pozwala innym aplikacjom wysyłać SMS-ów, więc Mimi robi to skrótem „Mimi SMS”. Tworzysz go raz. Potem mówisz, co i do kogo napisać, a po Twoim „tak” wiadomość wychodzi także przy zablokowanym telefonie.',
+      title: 'Wysyłanie SMS-ów bez stukania',
+      lead: 'iOS nie pozwala aplikacjom samodzielnie wysyłać SMS-ów, więc Mimi robi to skrótem „Mimi SMS”. Tworzysz go raz. Potem mówisz, co i do kogo napisać, a po Twoim „tak” wiadomość wychodzi sama: w samochodzie także przy zablokowanym telefonie, a od wersji 1.6 również z telefonu, bez formularza.',
       requirements: [
         'iPhone z iOS 27',
         'Mimi 1.4 lub nowsza',
@@ -262,26 +262,26 @@ const content: GuideContent = {
             {
               title: 'Włącz przełącznik w Mimi',
               body: [
-                'W Mimi stuknij koło zębate i w części „SMS w aucie” wejdź w pozycję skrótu „Mimi SMS”. Na dole włącz „Skrót „Mimi SMS” jest gotowy”.',
+                'W Mimi stuknij koło zębate i w części „SMS bez stukania” wejdź w pozycję skrótu „Mimi SMS”. W Mimi starszej niż 1.6 ta część nazywa się „SMS w aucie”. Na dole włącz „Skrót „Mimi SMS” jest gotowy”.',
                 'Jeśli widzisz tam „Zezwól Mimi na powiadomienia”, stuknij i zezwól. Bez tego wyzwalacz nie dostanie znaku.',
               ],
               shots: [
                 {
                   src: 'set-sms',
-                  alt: 'Ustawienia Mimi, część „SMS w aucie”',
-                  rings: [[14, 286, 374, 56]],
+                  alt: 'Ustawienia Mimi, część „SMS bez stukania”',
+                  rings: [[14, 539, 374, 56]],
                 },
                 {
                   src: 'mimi-wysylka-2',
-                  alt: 'Ekran „SMS w aucie” z włączonym przełącznikiem „Skrót „Mimi SMS” jest gotowy”',
-                  rings: [[14, 676, 374, 56]],
+                  alt: 'Ekran „SMS bez stukania” z włączonym przełącznikiem „Skrót „Mimi SMS” jest gotowy”',
+                  rings: [[14, 555, 374, 56]],
                 },
               ],
             },
             {
               title: 'Wyślij pierwszy SMS na postoju',
               body: [
-                'Podłącz telefon do auta i powiedz na przykład: „napisz do Ani, że już jadę”. Mimi przeczyta wiadomość i zapyta „Wysłać?”. Powiedz „tak” albo stuknij „Wyślij” na ekranie auta.',
+                'Powiedz na przykład: „napisz do Ani, że już jadę”. Mimi przeczyta wiadomość i zapyta „Wysłać?”. Powiedz „tak” albo stuknij „Wyślij” na ekranie telefonu lub auta. W Mimi starszej niż 1.6 działa to tylko po podłączeniu do auta.',
                 ALLOW,
               ],
             },
@@ -291,12 +291,12 @@ const content: GuideContent = {
       older: {
         title: 'Masz iOS 26 lub starszy?',
         intro:
-          'Zrób kroki 1–6, a potem od razu włącz przełącznik w Mimi. Wyzwalacza „Powiadomienie” w tych wersjach nie ma, więc skrót rusza tylko przy odblokowanym telefonie. Przełącznik z kroku 6 może się nazywać „Pokaż po uruchomieniu”.',
+          'Zrób kroki 1–6, a potem od razu włącz przełącznik w Mimi. Wyzwalacza „Powiadomienie” w tych wersjach nie ma, więc skrót rusza tylko w samochodzie i przy odblokowanym telefonie, a jego część w Ustawieniach Mimi nazywa się „SMS w aucie”. Przełącznik z kroku 6 może się nazywać „Pokaż po uruchomieniu”.',
       },
       problems: [
         {
           q: 'Mimi mówi, że SMS nie wyszedł',
-          a: 'Sprawdź po kolei: czy w filtrze jest „SMS wysyłka” bez spacji na końcu, czy skrót nazywa się „Mimi SMS”, czy Mimi ma zgodę na powiadomienia i czy przy pierwszym uruchomieniu padł wybór „Zawsze pozwalaj”. Na ekranie „SMS w aucie” zobaczysz, kiedy wyzwalacz ostatnio zadziałał.',
+          a: 'Sprawdź po kolei: czy w filtrze jest „SMS wysyłka” bez spacji na końcu, czy skrót nazywa się „Mimi SMS”, czy Mimi ma zgodę na powiadomienia i czy przy pierwszym uruchomieniu padł wybór „Zawsze pozwalaj”. Na ekranie „SMS bez stukania” zobaczysz, kiedy wyzwalacz ostatnio zadziałał.',
         },
         {
           q: 'Zamiast wysłać, telefon pokazuje okno z wiadomością',
@@ -304,11 +304,11 @@ const content: GuideContent = {
         },
         {
           q: 'Skrót przestał działać po zmianie języka Mimi',
-          a: 'Nazwa skrótu i tekst filtra zależą od języka. Aktualne znajdziesz w Mimi na ekranie „SMS w aucie”. Popraw je w skrócie.',
+          a: 'Nazwa skrótu i tekst filtra zależą od języka. Aktualne znajdziesz w Mimi na ekranie „SMS bez stukania”. Popraw je w skrócie.',
         },
         {
           q: 'Czy skrót jest potrzebny poza autem?',
-          a: 'Nie. Na telefonie Mimi otwiera gotowy SMS, który zatwierdzasz jednym stuknięciem.',
+          a: 'Nie musisz go mieć. Bez skrótu Mimi otwiera na telefonie gotowy SMS, który zatwierdzasz jednym stuknięciem. Ze skrótem, od wersji 1.6, SMS wychodzi po samym „tak”. Wolisz formularz? Wyłącz „Także z telefonu, bez formularza”. SMS do kilku osób naraz zawsze idzie przez formularz.',
         },
       ],
     },
@@ -466,7 +466,7 @@ const content: GuideContent = {
                 {
                   src: 'set-sms',
                   alt: 'Ustawienia Mimi, część „Czytanie SMS-ów”',
-                  rings: [[14, 457, 374, 53]],
+                  rings: [[14, 710, 374, 53]],
                 },
                 {
                   src: 'mimi-nowe-2',
@@ -759,7 +759,7 @@ const content: GuideContent = {
                 {
                   src: 'set-sms',
                   alt: 'Ustawienia Mimi, część „Czytanie SMS-ów”',
-                  rings: [[14, 510, 374, 53]],
+                  rings: [[14, 762, 374, 53]],
                 },
                 {
                   src: 'mimi-odczyt-2',
