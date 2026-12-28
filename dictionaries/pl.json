@@ -842,7 +842,7 @@
     "back": "Wróć do Mimi",
     "eyebrow": "Dokument",
     "title": "Polityka prywatności aplikacji Mimi",
-    "updated": "Ostatnia aktualizacja: 22 grudnia 2026",
+    "updated": "Ostatnia aktualizacja: 28 grudnia 2026",
     "lead": "Mimi nie ma kont użytkowników, serwerów ani bazy danych po stronie Codentra. Nie zbieramy, nie przechowujemy i nie analizujemy Twoich danych. Wszystko, co Mimi wie, znajduje się na Twoim telefonie. Jedyne dane, które opuszczają urządzenie, to treść polecenia wysyłana do dostawcy modelu językowego — na Twoim własnym kluczu API i na Twój rachunek.",
     "permissionsTitle": "Uprawnienia systemowe",
     "permissionsIntro": "Mimi prosi o uprawnienie dopiero wtedy, gdy pierwsze polecenie go wymaga. Każdego możesz odmówić — przestanie wtedy działać tylko ta jedna grupa poleceń.",
@@ -883,7 +883,7 @@
       },
       {
         "name": "Powiadomienia",
-        "use": "timery, budziki i przypomnienia; ciche powiadomienie uruchamiające Twój skrót do SMS-ów"
+        "use": "timery, budziki i przypomnienia; ciche powiadomienie uruchamiające Twój skrót do SMS-ów albo do połączeń"
       },
       {
         "name": "Multimedia (Apple Music)",
@@ -924,7 +924,7 @@
         ],
         "list": [
           "Dane zdrowotne i aktywności z aplikacji Zdrowie (kroki, puls, spalone kalorie, treningi). Odczyty są prezentowane i czytane na głos tylko na urządzeniu; nie trafiają do modelu językowego ani nigdzie indziej.",
-          "Odebrane wiadomości SMS i iMessage — Mimi nie ma dostępu do aplikacji Wiadomości. Jeśli sam ustawisz w aplikacji Skróty automatyzację albo skrót opisany w Ustawieniach Mimi, Skróty przekazują Mimi treść wiadomości, jej nadawcę i porę nadejścia, żeby mogła przeczytać je na głos. Mimi zapisuje je wyłącznie na urządzeniu i korzysta z nich najwyżej przez 12 godzin; starsze usuwa najpóźniej wtedy, gdy zapisuje kolejną wiadomość. Treść wiadomości i pora jej nadejścia nie trafiają do modelu językowego ani nigdzie indziej; o nazwie lub numerze nadawcy mówi punkt 2.",
+          "Odebrane wiadomości SMS i iMessage — Mimi nie ma dostępu do aplikacji Wiadomości. Jeśli sam ustawisz w aplikacji Skróty automatyzację albo skrót opisany w Ustawieniach Mimi, Skróty przekazują Mimi treść wiadomości, jej nadawcę i porę nadejścia, żeby mogła przeczytać je na głos. Mimi zapisuje je wyłącznie na urządzeniu i usuwa po 12 godzinach, najpóźniej przy pierwszym uruchomieniu aplikacji po tym czasie. Treść wiadomości i pora jej nadejścia nie trafiają do modelu językowego ani nigdzie indziej; o nazwie lub numerze nadawcy mówi punkt 2.",
           "Notatki zapisywane w Mimi — przechowywane w lokalnej bazie aplikacji.",
           "Zdjęcia — Mimi otwiera aparat lub galerię systemową; obrazy nie są nikomu przesyłane.",
           "Pliki i dokumenty PDF tworzone przez Mimi — pozostają w katalogu aplikacji na urządzeniu.",
@@ -972,7 +972,7 @@
       {
         "h": "9. Okres przechowywania",
         "body": [
-          "Codentra nie przechowuje danych, więc nie określa dla nich okresu retencji. Dane na urządzeniu pozostają tam do momentu, w którym je usuniesz. Wyjątkiem są wiadomości: z odebranych, które przekazały Mimi Skróty, Mimi korzysta najwyżej przez 12 godzin i usuwa je najpóźniej przy zapisie kolejnej wiadomości, a numer i treść SMS-a przekazanego do wysyłki w samochodzie usuwa po jego wysłaniu; jeśli do wysyłki nie dojdzie, tracą ważność po 10 minutach i znikają najpóźniej przy pierwszym uruchomieniu aplikacji po tym czasie. Historia rozmowy żyje tylko do zamknięcia aplikacji i możesz ją wyczyścić ikoną kosza. Notatki, ustawienia, klucze i zapisane wiadomości kasuje opcja „Usuń wszystkie dane Mimi” w Ustawieniach. Okresy retencji po stronie Anthropic, Telegrama i Twilio określają ich własne polityki."
+          "Codentra nie przechowuje danych, więc nie określa dla nich okresu retencji. Dane na urządzeniu pozostają tam do momentu, w którym je usuniesz. Wyjątkiem są wiadomości: odebrane, które przekazały Mimi Skróty, Mimi usuwa po 12 godzinach (punkt 4), a numer i treść SMS-a przekazanego do wysyłki w samochodzie usuwa po jego wysłaniu; jeśli do wysyłki nie dojdzie, tracą ważność po 10 minutach i znikają najpóźniej przy pierwszym uruchomieniu aplikacji po tym czasie. Historia rozmowy żyje tylko do zamknięcia aplikacji i możesz ją wyczyścić ikoną kosza. Notatki, ustawienia, klucze i zapisane wiadomości kasuje opcja „Usuń wszystkie dane Mimi” w Ustawieniach. Okresy retencji po stronie Anthropic, Telegrama i Twilio określają ich własne polityki."
         ],
         "list": []
       },
