@@ -190,7 +190,7 @@ const content: GuideContent = {
                 'Tap “Search” and type “Mimi”. Choose “SMS Recipient from Mimi” from the list.',
                 'Search for “Mimi” again and choose “SMS Text from Mimi”.',
               ],
-              tip: 'No Mimi actions in the list? Update Mimi, open it once and come back to Shortcuts. “Number from Mimi” in the screenshot isn’t needed here; only versions later than 1.4 have it.',
+              tip: 'No Mimi actions in the list? Update Mimi, open it once and come back to Shortcuts. “Number from Mimi” in the screenshot isn’t needed here; Mimi has it since version 1.5.',
               shots: [
                 {
                   src: 'sms-lista',
@@ -398,7 +398,7 @@ const content: GuideContent = {
             {
               title: 'Add “Read Message with Mimi”',
               body: ['Tap “Search”, type “Mimi” and choose “Read Message with Mimi”.'],
-              tip: 'No Mimi actions in the list? Update Mimi, open it once and come back to Shortcuts. “Number from Mimi” in the screenshot comes with versions later than 1.4.',
+              tip: 'No Mimi actions in the list? Update Mimi, open it once and come back to Shortcuts. “Number from Mimi” in the screenshot comes with version 1.5 and later.',
               shots: [
                 {
                   src: 'new-lista',
@@ -798,12 +798,12 @@ const content: GuideContent = {
         'The “Mimi Call” shortcut step by step, with screenshots. Say “call…”, and the iPhone connects without an extra question.',
       cardTitle: 'Calling without confirming',
       cardDescription: 'Say “call Anna”, and the iPhone connects without an extra question. The “Mimi Call” shortcut.',
-      badge: 'Mimi later than 1.4',
+      badge: 'Mimi 1.5 or later',
       title: 'Calling without confirming',
       lead: 'When an app wants to make a call, iOS shows a question and waits for a tap. The “Mimi Call” shortcut skips it: you say “call Anna”, Mimi says who she is calling and connects. You create it once.',
       notice:
-        'This shortcut needs a version of Mimi later than 1.4. If “Number from Mimi” isn’t in the list in step 3, your Mimi is older. Update it in the App Store, and if there is no update yet, come back after the next release.',
-      requirements: ['iPhone with iOS 27', 'Mimi later than 1.4', 'Notifications allowed for Mimi'],
+        'This shortcut needs Mimi 1.5 or later. If “Number from Mimi” isn’t in the list in step 3, update Mimi in the App Store, open it once and come back to Shortcuts.',
+      requirements: ['iPhone with iOS 27', 'Mimi 1.5 or later', 'Notifications allowed for Mimi'],
       copy: [{ label: 'Shortcut name and notification filter', value: 'Mimi Call' }],
       groups: [
         {

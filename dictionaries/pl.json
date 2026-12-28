@@ -939,7 +939,8 @@
         "list": [
           "Telegram (funkcja subskrypcyjna) — treść wiadomości i identyfikator czatu trafiają do interfejsu Telegram Bot API, na Twoim własnym tokenie bota.",
           "Połączenia i SMS-y przez Twilio (funkcja opcjonalna, dla zaawansowanych) — numer docelowy i treść wiadomości trafiają do Twilio, na konto należące do Ciebie. Codentra nie pośredniczy ani w połączeniu, ani w jego rozliczeniu.",
-          "Wiadomości SMS, iMessage i e-maile wysyłane bez tych funkcji przechodzą przez standardowe okna systemowe iOS — Mimi jedynie je wypełnia, a wysyłkę potwierdzasz Ty. W samochodzie (CarPlay) SMS-a wysyła utworzony przez Ciebie skrót „Mimi SMS” w aplikacji Skróty, po Twoim potwierdzeniu głosem albo stuknięciem: Mimi przekazuje temu skrótowi numer i treść wiadomości."
+          "Wiadomości SMS, iMessage i e-maile wysyłane bez tych funkcji przechodzą przez standardowe okna systemowe iOS — Mimi jedynie je wypełnia, a wysyłkę potwierdzasz Ty. W samochodzie (CarPlay) SMS-a wysyła utworzony przez Ciebie skrót „Mimi SMS” w aplikacji Skróty, po Twoim potwierdzeniu głosem albo stuknięciem: Mimi przekazuje temu skrótowi numer i treść wiadomości.",
+          "Połączenia telefoniczne wykonuje system iOS na Twoim telefonie. Jeśli utworzysz w aplikacji Skróty skrót „Mimi połączenie”, Mimi przekazuje mu numer telefonu osoby, do której każesz zadzwonić."
         ]
       },
       {

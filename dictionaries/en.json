@@ -939,7 +939,8 @@
         "list": [
           "Telegram (a subscription feature) — the message content and the chat identifier go to the Telegram Bot API, on your own bot token.",
           "Calls and text messages through Twilio (an optional feature, for advanced users) — the destination number and the message content go to Twilio, on an account belonging to you. Codentra is not an intermediary in the call or in its billing.",
-          "Text messages, iMessages and emails sent without these features go through the standard iOS system sheets — Mimi only fills them in, and you confirm the sending. In the car (CarPlay), a text message is sent by the “Mimi SMS” shortcut that you create in the Shortcuts app, after you confirm by voice or with a tap: Mimi hands that shortcut the number and the text of the message."
+          "Text messages, iMessages and emails sent without these features go through the standard iOS system sheets — Mimi only fills them in, and you confirm the sending. In the car (CarPlay), a text message is sent by the “Mimi SMS” shortcut that you create in the Shortcuts app, after you confirm by voice or with a tap: Mimi hands that shortcut the number and the text of the message.",
+          "Phone calls are placed by iOS on your phone. If you create the “Mimi Call” shortcut in the Shortcuts app, Mimi hands it the phone number of the person you want to call."
         ]
       },
       {
